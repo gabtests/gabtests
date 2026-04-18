@@ -1,5 +1,6 @@
 # 💫 About Me:
 Conta github para fazer testes e aprender a usa-lo corretamente
+https://gabtests.github.io/minimalist-portfolio/
 
 
 ## 🌐 Socials:
