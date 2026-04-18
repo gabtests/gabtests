@@ -1,5 +1,5 @@
 # 💫 About Me:
-Conta github para fazer teste e aprender a sualo corretamente
+Conta github para fazer testes e aprender a usa-lo corretamente
 
 
 ## 🌐 Socials:
